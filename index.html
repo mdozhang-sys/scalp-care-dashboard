@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="中国线上头皮护理市场的公开数据与产品参照。">
+<title>头皮护理市场观察</title>
+<style>
+:root{color-scheme:light;--text:#192e26;--muted:#52665d;--green:#246451;--paper:#fff;--field:#f3f6f1;--rule:#dce8e1}
+*{box-sizing:border-box}
+body{margin:0;background:var(--field);color:var(--text);font:15px/1.65 "Microsoft YaHei","PingFang SC",system-ui,sans-serif}
+a{color:var(--green);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:2px solid #a55827;outline-offset:4px}
+main{max-width:950px;margin:auto;padding:24px 22px 54px}
+header{background:#193f34;color:#f4f9f2;padding:30px 34px;border-radius:20px}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(33px,6vw,51px);line-height:1.2;margin:6px 0 13px;letter-spacing:-.035em}
+h2{font-size:23px;line-height:1.35}
+h3{font-size:16px}
+header p{color:#dcebe1}
+nav{display:flex;flex-wrap:wrap;gap:7px 16px;margin-top:18px}
+nav a{color:#ecf7ee}
+.section{margin-top:15px;padding:23px 25px;border:1px solid var(--rule);border-radius:15px;background:var(--paper)}
+.subtle,.caption{color:var(--muted);font-size:13px}
+.subtle{margin:5px 0 13px}.caption{margin-top:13px}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:15px 0}
+.metrics div{padding:10px 13px;background:#eaf2ec;border-radius:9px}
+.metrics strong{display:block;font-size:26px;line-height:1.3;font-variant-numeric:tabular-nums}
+.metrics span{font-size:12px;color:var(--muted)}
+.toggle{display:flex;flex-wrap:wrap;gap:7px;margin:11px 0}
+.toggle button{font:inherit;font-weight:650;border:1px solid #cddcd2;border-radius:7px;color:var(--green);background:white;padding:5px 10px;cursor:pointer}
+.toggle button[aria-pressed=true]{background:var(--green);color:white;border-color:var(--green)}
+.bars{display:grid;gap:10px;margin-top:12px}
+.bar{display:grid;grid-template-columns:48px minmax(55px,1fr) 94px;gap:10px;align-items:center}
+.bar strong{text-align:right;font-variant-numeric:tabular-nums;font-size:13px}
+.track{height:11px;background:#edf2ef;border-radius:6px;overflow:hidden}
+.track i{display:block;height:100%;background:#488872;border-radius:inherit}
+.track i.negative{background:#b56238}
+.refs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:12px}
+.refs article{border-left:2px solid #bfdbca;padding-left:12px}
+.refs p{font-size:13px;color:var(--muted);margin:3px 0 7px}
+@media(max-width:560px){main{padding:12px 10px 32px}header,.section{padding:18px 14px}.metrics div{padding:8px 6px}.metrics strong{font-size:20px}.metrics span{font-size:11px}.refs{grid-template-columns:1fr;gap:15px}.bar{gap:6px;grid-template-columns:38px minmax(48px,1fr) 79px}}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <p>中国线上市场 · 公开资料</p>
+    <h1>头皮护理市场观察</h1>
+    <p>对照抖音、天猫、京东和淘宝的公开监测结果，了解品牌已经推出的头皮护理产品。</p>
+    <nav aria-label="页面导航"><a href="#market">市场对照</a><a href="#products">产品参照</a><a href="#notes">数据口径</a></nav>
+  </header>
+  <section class="section" id="market" aria-labelledby="market-title">
+    <h2 id="market-title">四平台市场对照</h2>
+    <p class="subtle">品观第三方监测 · 2026 年 1–10 月</p>
+    <div class="metrics">
+      <div><strong>24.59 亿</strong><span>四平台监测成交额</span></div>
+      <div><strong>+53%</strong><span>四平台成交额同比</span></div>
+      <div><strong>61.7%</strong><span>抖音占四平台样本</span></div>
+    </div>
+    <div class="toggle" role="group" aria-label="选择查看指标"><button type="button" data-mode="volume" aria-pressed="true">成交额</button><button type="button" data-mode="growth" aria-pressed="false">同比变化</button></div>
+    <div class="bars" id="chart" role="list" aria-live="polite">
+      <div class="bar" role="listitem"><span>抖音</span><span class="track" aria-hidden="true"><i style="width:100%"></i></span><strong>15.17 亿元</strong></div>
+      <div class="bar" role="listitem"><span>天猫</span><span class="track" aria-hidden="true"><i style="width:49.8%"></i></span><strong>7.55 亿元</strong></div>
+      <div class="bar" role="listitem"><span>京东</span><span class="track" aria-hidden="true"><i style="width:8%"></i></span><strong>1.21 亿元</strong></div>
+      <div class="bar" role="listitem"><span>淘宝</span><span class="track" aria-hidden="true"><i style="width:4.35%"></i></span><strong>0.66 亿元</strong></div>
+    </div>
+    <p class="caption">这些数字对应四个平台的监测样本，数据期为十个月。<a href="https://www.pinguan.com/media/23127/">查看来源</a></p>
+  </section>
+  <section class="section" id="products" aria-labelledby="products-title">
+    <h2 id="products-title">头皮护理产品参照</h2>
+    <p class="subtle">产品定位与用法按品牌官网整理。</p>
+    <div class="refs">
+      <article><h3>Lilyeve 刷头精华</h3><p>沿发缝把精华直接涂在头皮，刷头兼顾定点涂抹和按摩。</p><a href="https://www.lilyeveus.com/products/lilyeve-antidandruff-scalpturn-ampoule100">品牌官网</a></article>
+      <article><h3>Aromatica 茶树头皮喷雾</h3><p>品牌面向油性头皮护理，用细长喷嘴接近头皮分区喷涂。</p><a href="https://aromatica.co.kr/product/detail.html?product_no=1399">品牌官网</a></article>
+      <article><h3>卡诗 Genesis 头皮精华</h3><p>用滴管分区涂抹并留敷，国际官网强调强韧和减少断发所致掉发。</p><a href="https://www.kerastase-usa.com/collections/genesis/3474637159375.html">品牌官网</a></article>
+    </div>
+  </section>
+  <section class="section" id="notes" aria-labelledby="notes-title">
+    <h2 id="notes-title">数据口径</h2>
+    <p class="caption">这里展示对外可查的市场资料。罗盘头皮护理的月度品牌和商品榜可在<a href="https://cathy-yuu.github.io/shampoo-market-dashboard/#compass">原公开市场看板</a>中查看，进入后在细分类目选「头皮护理」。</p>
+  </section>
+</main>
+<script>
+const platforms = [
+  {name:"抖音", volume:15.17, growth:79.40},
+  {name:"天猫", volume:7.55, growth:47.76},
+  {name:"京东", volume:1.21, growth:-36.98},
+  {name:"淘宝", volume:.66, growth:12.85},
+];
+const controls = document.querySelectorAll("[data-mode]");
+for (const button of controls) button.addEventListener("click", () => {
+  const mode = button.dataset.mode;
+  for (const control of controls) control.setAttribute("aria-pressed", control === button ? "true" : "false");
+  const max = Math.max(...platforms.map((row) => Math.abs(row[mode])));
+  document.getElementById("chart").innerHTML = platforms.map((row) => {
+    const value = row[mode];
+    const label = mode === "volume" ? value.toFixed(2) + " 亿元" : (value > 0 ? "+" : "") + value.toFixed(2) + "%";
+    return '<div class="bar" role="listitem"><span>' + row.name + '</span><span class="track" aria-hidden="true"><i class="' + (value < 0 ? "negative" : "") + '" style="width:' + Math.abs(value)/max*100 + '%"></i></span><strong>' + label + '</strong></div>';
+  }).join("");
+});
+</script>
+</body>
+</html>
